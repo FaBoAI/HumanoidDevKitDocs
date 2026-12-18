@@ -9,10 +9,10 @@
       
       
       
-        <link rel="prev" href="../leader_arm_assembly/">
+        <link rel="prev" href="../leader_arm_bom/">
       
       
-        <link rel="next" href="../../usage/usage/">
+        <link rel="next" href="../leader_arm_assembly/">
       
       
         
@@ -23,7 +23,7 @@
     
     
       
-        <title>Leader ARMの配線 - FaBo HumanoidDevKit Docs</title>
+        <title>Leader ARMのID割振 - FaBo HumanoidDevKit Docs</title>
       
     
     
@@ -80,7 +80,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#leader-arm" class="md-skip">
+        <a href="#id" class="md-skip">
           コンテンツにスキップ
         </a>
       
@@ -115,7 +115,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Leader ARMの配線
+              Leader ARMのID割振
             
           </span>
         </div>
@@ -1731,6 +1731,125 @@
                 
   
   
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Leader ARMのID割振
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Leader ARMのID割振
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="目次">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      目次
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#dynamixel-wizard" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Dynamixel Wizard
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        配線
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#dynamixel-winzard" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Dynamixel Winzardの操作
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        構成
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
   
   
     <li class="md-nav__item">
@@ -1750,44 +1869,6 @@
   
 
       </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-    
-  
-  
-  
-    <li class="md-nav__item md-nav__item--active">
-      
-      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
-      
-      
-        
-      
-      
-      <a href="./" class="md-nav__link md-nav__link--active">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Leader ARMの配線
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-      
     </li>
   
 
@@ -2012,6 +2093,58 @@
     
   
   
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      目次
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#dynamixel-wizard" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Dynamixel Wizard
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        配線
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#dynamixel-winzard" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Dynamixel Winzardの操作
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        構成
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
 </nav>
                   </div>
                 </div>
@@ -2027,11 +2160,83 @@
 
 
 
-<div><h1 id="leader-arm">Leader ARMの配線</h1>
-<div class="admonition note">
-<p class="admonition-title">準備中</p>
-<p>このページは現在準備中です。内容は順次公開予定です。</p>
-</div></div>
+<div><h1 id="id">IDを割り振る</h1>
+<h2 id="dynamixel-wizard">Dynamixel Wizard</h2>
+<p><a href="https://docs.robotis.com/docs/software/dynamixel_wizard_2_0/introduction/">Dynamixel Wizard 2.0</a>をインストールします。</p>
+<h2 id="_1">配線</h2>
+<p><img alt="" src="../img/connect.jpg"></p>
+<p>XL330-M288-TとU202 Power Hub Board, U2D2を接続します。12VのACアダプターで接続してください。</p>
+<h2 id="dynamixel-winzard">Dynamixel Winzardの操作</h2>
+<p>Dynamixel Winzardを起動します。</p>
+<p><img alt="" src="../img/wizard001.jpg"></p>
+<p>U2D2の認識デバイス名を選びます。</p>
+<p><img alt="" src="../img/wizard002.jpg"></p>
+<p>Baud Rateを選びます。最初は、広範囲に指定しておくと見つかります。</p>
+<p><img alt="" src="../img/wizard003.jpg"></p>
+<p>Scanして発見したデバイスIDを指定の番号に、Buan Rateを1Mに設定し、Saveします。</p>
+<p><img alt="" src="../img/wizard004.jpg"></p>
+<h2 id="_2">構成</h2>
+<p>各腕に DYNAMIXEL XL330 を 8 個、左右で合計 16 個使います。</p>
+<table>
+<thead>
+<tr>
+<th>位置（肩側から）</th>
+<th>部品</th>
+<th>左腕 ID</th>
+<th>右腕 ID</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>肩ベース（パイプ上）</td>
+<td>DOF8 base / case</td>
+<td>1</td>
+<td>11</td>
+</tr>
+<tr>
+<td>肩</td>
+<td>DOF7</td>
+<td>2</td>
+<td>12</td>
+</tr>
+<tr>
+<td>上腕（上側）</td>
+<td>DOF5</td>
+<td>3</td>
+<td>13</td>
+</tr>
+<tr>
+<td>上腕（下側）</td>
+<td>DOF5</td>
+<td>4</td>
+<td>14</td>
+</tr>
+<tr>
+<td>前腕</td>
+<td>DOF4</td>
+<td>5</td>
+<td>15</td>
+</tr>
+<tr>
+<td>手首 1</td>
+<td>DOF3</td>
+<td>6</td>
+<td>16</td>
+</tr>
+<tr>
+<td>手首 2</td>
+<td>DOF2</td>
+<td>7</td>
+<td>17</td>
+</tr>
+<tr>
+<td>グリップ</td>
+<td>DOF1</td>
+<td>8</td>
+<td>18</td>
+</tr>
+</tbody>
+</table></div>
 
 
 

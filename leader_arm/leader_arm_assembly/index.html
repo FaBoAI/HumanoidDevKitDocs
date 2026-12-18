@@ -9,10 +9,10 @@
       
       
       
-        <link rel="prev" href="../leader_arm_bom/">
+        <link rel="prev" href="../leader_arm_wizard/">
       
       
-        <link rel="next" href="../leader_arm_build/">
+        <link rel="next" href="../../usage/usage/">
       
       
         
@@ -1731,6 +1731,34 @@
                 
   
   
+  
+  
+    <li class="md-nav__item">
+      <a href="../leader_arm_wizard/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Leader ARMのID割振
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
     
   
   
@@ -1990,34 +2018,6 @@
   
 </nav>
       
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../leader_arm_build/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Leader ARMの配線
-  
-
-    
-  </span>
-  
-  
-
-      </a>
     </li>
   
 
@@ -2464,7 +2464,7 @@
 <p><img alt="" src="../img/leader_photo_stand.jpg" width="400"></p>
 <div class="admonition note">
 <p class="admonition-title">このページについて</p>
-<p>3D モデル（Fusion: OtterLeader.Rev2）と実機の写真をもとに作成しています。部品番号とネジ類の一覧は <a href="../leader_arm_bom/">Leader ARMのBOM</a> を、配線の詳細は <a href="../leader_arm_build/">Leader ARMの配線</a> を参照してください。</p>
+<p>3D モデル（Fusion: OtterLeader.Rev2）と実機の写真をもとに作成しています。部品番号とネジ類の一覧は <a href="../leader_arm_bom/">Leader ARMのBOM</a> を、配線の詳細は <a href="leader_arm_build.md">Leader ARMの配線</a> を参照してください。</p>
 </div>
 <h2 id="_1">構成</h2>
 <p>各腕に DYNAMIXEL XL330 を 8 個、左右で合計 16 個使います。</p>
@@ -2481,50 +2481,50 @@
 <tr>
 <td>肩ベース（パイプ上）</td>
 <td>DOF8 base / case</td>
-<td>8</td>
-<td>18</td>
+<td>1</td>
+<td>11</td>
 </tr>
 <tr>
 <td>肩</td>
 <td>DOF7</td>
-<td>7</td>
-<td>17</td>
-</tr>
-<tr>
-<td>上腕（上側）</td>
-<td>DOF5</td>
-<td>6</td>
-<td>16</td>
-</tr>
-<tr>
-<td>上腕（下側）</td>
-<td>DOF5</td>
-<td>5</td>
-<td>15</td>
-</tr>
-<tr>
-<td>前腕</td>
-<td>DOF4</td>
-<td>4</td>
-<td>14</td>
-</tr>
-<tr>
-<td>手首 1</td>
-<td>DOF3</td>
-<td>3</td>
-<td>13</td>
-</tr>
-<tr>
-<td>手首 2</td>
-<td>DOF2</td>
 <td>2</td>
 <td>12</td>
 </tr>
 <tr>
+<td>上腕（上側）</td>
+<td>DOF5</td>
+<td>3</td>
+<td>13</td>
+</tr>
+<tr>
+<td>上腕（下側）</td>
+<td>DOF5</td>
+<td>4</td>
+<td>14</td>
+</tr>
+<tr>
+<td>前腕</td>
+<td>DOF4</td>
+<td>5</td>
+<td>15</td>
+</tr>
+<tr>
+<td>手首 1</td>
+<td>DOF3</td>
+<td>6</td>
+<td>16</td>
+</tr>
+<tr>
+<td>手首 2</td>
+<td>DOF2</td>
+<td>7</td>
+<td>17</td>
+</tr>
+<tr>
 <td>グリップ</td>
 <td>DOF1</td>
-<td>1</td>
-<td>11</td>
+<td>8</td>
+<td>18</td>
 </tr>
 </tbody>
 </table>
@@ -2594,7 +2594,7 @@
 <li>XL330 は 5V 駆動です。Power Hub Board には 5V を供給してください。</li>
 </ul>
 <p><img alt="" src="../img/leader_photo_cable.jpg" width="480"></p>
-<p>詳しくは <a href="../leader_arm_build/">Leader ARMの配線</a> を参照してください。</p>
+<p>詳しくは <a href="leader_arm_build.md">Leader ARMの配線</a> を参照してください。</p>
 <h2 id="11">11.スタンドに取り付ける</h2>
 <h3 id="11-1">11-1.スタンド上部にアダプタを付ける</h3>
 <p>三脚（ライトスタンド）の先端にある 1/4" ネジ付きの受け軸（ダボ）に、3D プリントの半割アダプタを被せます。</p>
@@ -2617,7 +2617,7 @@
 <h2 id="12">12.完成</h2>
 <p><img alt="" src="../img/leader012.jpg"></p>
 <p><img alt="" src="../img/leader_photo_grip.jpg" width="400"></p>
-<p>組み立てが終わったら、<a href="../../usage/usage/">各種コマンドの操作</a> を参照して動作を確認します。リーダーが応答しないときは、まず 5V 電源とケーブルの接続を確認してください。</p></div>
+<p>組み立てが終わったら、<a href="../../usage/usage/">各種コマンドの操作</a> を参照して動作を確認します。リーダーが応答しないときは、まず 12V 電源とケーブルの接続を確認してください。</p></div>
 
 
 
