@@ -8,11 +8,11 @@
 
 ![](./img/connect.jpg)
 
-XL330-M288-TとU202 Power Hub Board, U2D2を接続します。12VのACアダプターで接続してください。
+XL330-M288-TとU2D2 Power Hub Board, U2D2を接続します。12VのACアダプターで接続してください。
 
-## Dynamixel Winzardの操作
+## Dynamixel Wizardの操作
 
-Dynamixel Winzardを起動します。
+Dynamixel Wizardを起動します。
 
 ![](./img/wizard001.jpg)
 
@@ -24,7 +24,7 @@ Baud Rateを選びます。最初は、広範囲に指定しておくと見つ�
 
 ![](./img/wizard003.jpg)
 
-Scanして発見したデバイスIDを指定の番号に、Buan Rateを1Mに設定し、Saveします。
+Scanして発見したデバイスIDを指定の番号に、Baud Rateを1Mに設定し、Saveします。
 
 ![](./img/wizard004.jpg)
 
