@@ -25,13 +25,56 @@ markdown_extensions:
   - attr_list
 nav:
   - Home: "index.md"
-  - Cable: "cable.md"
+  - QDD:
+    - QDDのID: "qdd/id.md"
+    - QDDのCable: "qdd/cable.md"
   - Hand: 
     - Hand部品BOM: "hand/hand_bom.md"
     - Hand組立: "hand/hand_build.md" 
   - Wrist:
     - Wrist部品BOM: "wrist/wrist_bom.md"
-    - Wrist組立: "wrist/wrist_build.md"    
+    - Wrist組立: "wrist/wrist_build.md"
+  - Elbow:
+    - Elbow部品BOM: "elbow/elbow_bom.md"
+    - Elbow組立: "elbow/elbow_build.md"
+    - 重量: "elbow/elbow_weight.md"
+  - 土台の組立:
+    - 土台の部品BOM: "base/base_bom.md"
+    - 土台の組立: "base/base_build.md"
+    - 重量: "base/base_weight.md"
+  - 昇降機:
+    - 昇降機の部品BOM: "lift/lift_bom.md"
+    - 昇降機の組立: "lift/lift_build.md"
+    - 重量: "lift/lift_weight.md"
+  - 上半身:
+    - 上半身の部品BOM: "body/body_bom.md"
+    - 上半身の組立: "body/body_build.md"
+    - 重量: "body/body_weight.md"
+  - Shoulder:
+    - Shoulder部品BOM: "shoulder/shoulder_bom.md"
+    - Shoulder組立: "shoulder/shoulder_build.md"
+    - 重量: "shoulder/shoulder_weight.md"
+  - Joint:
+    - 腕とボディ部品BOM: "joint/joint_bom.md"
+    - 腕とボディの連結: "joint/joint_build.md"
+  - 配線:
+    - 配線BOM: "electrical/electrical_bom.md"
+    - 配線: "electrical/electrical_build.md"
+  - Camera:
+    - Camera部品BOM: "camera/camera_bom.md"
+    - Cameraの取付: "camera/camera_build.md"
+  - Jetson:
+    - JetsonのBOM: "jetson/jetson_bom.md"
+    - Jetsonの配線: "jetson/jetson_build.md"
+  - Leader ARM:
+    - Leader ARMのBOM: "leader_arm/leader_arm_bom.md"
+    - Leader ARMのID割振: "leader_arm/leader_arm_wizard.md"
+    - Leader ARMの組立: "leader_arm/leader_arm_assembly.md"
+  - 操作方法:
+    - 各種コマンドの操作: "usage/usage.md"
+  - その他:
+    - OSS Hmanoid: "etc/oss.md"
+    - QDD: "etc/qdd.md"
 extra_css:
 #  - "https://fonts.googleapis.com/earlyaccess/notosansjp.css"
 #  - "https://fonts.googleapis.com/css?family=Open+Sans:600,800"

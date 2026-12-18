@@ -2,12 +2,12 @@
 
 ## プレビュー
 
-![](./img/hand_parts.png)
+![](./img/hand_parts.jpg)
 
 ## 部品一覧
 
 
-![](./img/h000.png)
+![](./img/h000.jpg)
 
 
 |No|名称|個数|概要|
@@ -22,13 +22,13 @@
 |H007|finger_left|1|左のfinger|
 |H008|finger_right|1|右のfinger|
 
-![](./img/h100.png)
+![](./img/h100.jpg)
 
 
 |No|名称|個数|概要|
 |:--|:--|:--|:--|
 |H101|Linear|2|Linear|
-|H102|M4x100mm|4|Rotorと連結|
+|H102|M4x100mm|2|Rotorと連結|
 |M103|M3x20六角ネジ|4|M3x20mmでLinearとベースを固定|
 |M104|M3ナット|6|M3ナット|
 |M105|M3x14mm皿ねじ|2|Rotor ARMとの連結|
